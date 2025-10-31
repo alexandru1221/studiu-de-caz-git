@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studiu de Caz: GIT / GITHUB</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#333; }
+  header { background:#2c3e50; color:#fff; text-align:center; padding:30px 10px; }
+  nav { background:#34495e; display:flex; justify-content:center; }
+  nav a { color:white; padding:14px 20px; text-decoration:none; display:block; cursor:pointer; }
+  nav a:hover { background:#1abc9c; }
+  main { max-width:900px; margin:30px auto; padding:20px; background:#fff; border-radius:10px; box-shadow:0 0 15px rgba(0,0,0,0.1); min-height:400px; }
+  img { display:block; margin:15px auto; max-width:200px; height:auto; border-radius:5px; box-shadow:0 0 10px rgba(0,0,0,0.1); }
+  footer { text-align:center; padding:15px; background:#2c3e50; color:#fff; border-top:3px solid #1abc9c; margin-top:20px; }
+  h2 { color:#2c3e50; margin-bottom:15px; border-bottom:2px solid #1abc9c; padding-bottom:5px; }
+  ul, ol { padding-left:20px; margin-bottom:15px; }
+  p { margin-bottom:10px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Studiu de Caz: Importanța GIT / GITHUB</h1>
+</header>
+
+<nav>
+  <a onclick="showPage('intro')">Introducere</a>
+  <a onclick="showPage('avantaje')">Avantaje</a>
+  <a onclick="showPage('pasi')">Pași Practici</a>
+  <a onclick="showPage('exemplu')">Exemplu Practic</a>
+</nav>
+
+<main id="content">
+  <!-- Conținutul se va încărca aici -->
+</main>
+
+<footer>
+  <p>Autor: Galan Alexandru | Anul 4 | 2025</p>
+</footer>
+
+<script>
+  // Obiect cu pagini
+  const pages = {
+    intro: `
+      <h2>Introducere</h2>
+      <p>Git este un sistem de control al versiunilor creat pentru a urmări modificările codului sursă. GitHub este o platformă online unde echipele pot colabora, păstra codul în siguranță și coordona proiectele.</p>
+      <p>Aceste instrumente sunt esențiale pentru gestionarea proiectelor complexe cu mai mulți membri.</p>
+      <img src="https://git-scm.com/images/logos/downloads/Git-Logo-2Color.png" alt="Git Logo">
+    `,
+    avantaje: `
+      <h2>Avantaje pentru echipa de lucru</h2>
+      <ul>
+        <li>Colaborare simultană fără conflicte majore.</li>
+        <li>Istoric complet al modificărilor și posibilitatea de revenire.</li>
+        <li>Feedback rapid prin Pull Request-uri și comentarii.</li>
+        <li>Integrare cu management de proiect (Issues, Projects).</li>
+        <li>Reducerea timpului pierdut cu sincronizarea manuală.</li>
+      </ul>
+      <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub Logo">
+    `,
+    pasi: `
+      <h2>Pași Practici pentru proiecte comune</h2>
+      <ol>
+        <li>Crearea repository-ului pe GitHub.</li>
+        <li>Clonarea repository-ului pe calculatorul local.</li>
+        <li>Crearea fișierelor și commit-uri frecvente.</li>
+        <li>Push-ul modificărilor pe repository-ul remote.</li>
+        <li>Lucrul pe branch-uri separate.</li>
+        <li>Deschiderea Pull Request-urilor și revizuirea codului.</li>
+        <li>Integrarea schimbărilor aprobate în branch-ul principal.</li>
+      </ol>
+    `,
+    exemplu: `
+      <h2>Exemplu Practic și Concluzie</h2>
+      <p>Într-un proiect de site web realizat de 4 studenți, fiecare membru lucrează pe propriul branch, apoi face Pull Request pentru integrare. GitHub facilitează urmărirea progresului și prevenirea suprascrierilor.</p>
+      <p>Concluzia studiului: utilizarea GIT și GitHub îmbunătățește productivitatea, claritatea modificărilor și comunicarea în echipă.</p>
+    `
+  };
+
+  // Funcția care schimbă conținutul
+  function showPage(page) {
+    document.getElementById('content').innerHTML = pages[page];
+  }
+
+  // La început afișăm Introducere
+  showPage('intro');
+</script>
+
+</body>
+</html>
